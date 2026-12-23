@@ -1,6 +1,6 @@
 import { Maximize2, Play } from 'lucide-react'
 import { useEffect, useRef, useState } from 'react'
-import witnessCtaImage from '../assets/images/lightochero.jpeg'
+import witnessCtaImage from '../assets/images/lightochero.webp'
 import {
   witnessLongFormVideo,
   witnessVideoCards,
@@ -76,7 +76,6 @@ function WitnessVideos() {
   return (
     <section className="witness-video-page">
       <div className="witness-video-intro">
-        <span className="eyebrow">{witnessVideoIntro.eyebrow}</span>
         <h1>{witnessVideoIntro.title}</h1>
         <p>{witnessVideoIntro.description}</p>
       </div>

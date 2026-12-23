@@ -53,14 +53,13 @@ function Navbar() {
     >
       <div className="container header-inner">
         <div className="brand-block">
-          <NavLink className="brand-mark" to="/">
+          <NavLink className="brand-mark" to="/" aria-label={organizationName}>
             <img
               className="brand-logo"
-              src="/brand/light-overcomes-logo-nav.png"
-              alt=""
+              src="/brand/light-overcomes-logo-main.png"
+              alt="Light Overcomes"
               decoding="async"
             />
-            {organizationName}
           </NavLink>
         </div>
 

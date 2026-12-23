@@ -1,8 +1,8 @@
 import { useEffect, useRef } from 'react'
 import { Link } from 'react-router-dom'
-import christianValuesImage from '../assets/images/christianvalues.jpeg'
-import resourcesConnectImage from '../assets/images/panobible.jpeg'
-import witnessCardsImage from '../assets/images/gospelcards_flipped.jpeg'
+import christianValuesImage from '../assets/images/christianvalues.webp'
+import resourcesConnectImage from '../assets/images/panobible.webp'
+import witnessCardsImage from '../assets/images/gospelcards_flipped.webp'
 import EmailSignupForm from '../components/email/EmailSignupForm'
 import { bookSnippetCards, pageDescriptions, pageTitles, resourceCards } from '../data/siteContent'
 import { isEmailSignupVisible } from '../lib/emailSubscribers'
@@ -51,7 +51,6 @@ function Resources() {
     <>
       <section className="resources-page">
         <div className="resources-intro">
-          <span className="eyebrow">Resources Hub</span>
           <h1>{pageTitles.resources}</h1>
           <p>{pageDescriptions.resources}</p>
         </div>

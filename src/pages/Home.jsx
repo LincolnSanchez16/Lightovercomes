@@ -1,10 +1,10 @@
 import { CircleCheck } from 'lucide-react'
 import { useState } from 'react'
 import { Link } from 'react-router-dom'
-import aboutHomeImage from '../assets/images/about-forest.jpeg'
-import givingImage from '../assets/images/giving.jpeg'
-import connectImage from '../assets/images/lightochero.jpeg'
-import heroImage from '../assets/images/LOnewgreen.jpeg'
+import aboutHomeImage from '../assets/images/about-forest.webp'
+import givingImage from '../assets/images/giving.webp'
+import connectImage from '../assets/images/lightochero.webp'
+import heroImage from '../assets/images/LOnewgreen.webp'
 import ContactForm from '../components/contact/ContactForm'
 import EmailSignupForm from '../components/email/EmailSignupForm'
 import { homeContent, isGivingVisible } from '../data/siteContent'
@@ -26,7 +26,14 @@ function Home() {
           <div className="landing-hero-overlay hero-frame-overlay" />
         </div>
         <div className="landing-hero-inner">
-          <h1>{homeContent.title}</h1>
+          <h1 className="landing-hero-title">
+            <img
+              className="landing-hero-wordmark"
+              src="/brand/light-overcomes-wordmark-white.png"
+              alt={homeContent.title}
+              decoding="async"
+            />
+          </h1>
 
           <div className="landing-hero-actions">
             {homeContent.heroActions.map((action) => (

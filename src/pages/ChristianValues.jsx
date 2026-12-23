@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useRef, useState } from 'react'
 import { ChevronLeft, ChevronRight } from 'lucide-react'
-import valuesResourceImage from '../assets/images/lightochero.jpeg'
-import panoBibleImage from '../assets/images/panobible.jpeg'
+import valuesResourceImage from '../assets/images/lightochero.webp'
+import panoBibleImage from '../assets/images/panobible.webp'
 import {
   christianValueCategories,
   christianValuesIntro,

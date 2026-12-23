@@ -1,7 +1,7 @@
 import { ChevronDown } from 'lucide-react'
 import { useId, useState } from 'react'
 import { Link } from 'react-router-dom'
-import heroImage from '../assets/images/LOnewgreen.jpeg'
+import heroImage from '../assets/images/LOnewgreen.webp'
 import EmailSignupForm from '../components/email/EmailSignupForm'
 import { aboutContent, shopStoreUrl } from '../data/siteContent'
 import { isEmailSignupVisible } from '../lib/emailSubscribers'

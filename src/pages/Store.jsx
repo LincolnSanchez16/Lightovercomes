@@ -6,7 +6,6 @@ function Store() {
   return (
     <section className="store-page">
       <header className="store-intro">
-        <span className="eyebrow">{storeContent.eyebrow}</span>
         <h1>{storeContent.title}</h1>
         <p>{storeContent.description}</p>
         <div className="store-intro-actions">
