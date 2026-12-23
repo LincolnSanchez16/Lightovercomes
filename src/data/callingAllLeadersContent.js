@@ -4,7 +4,7 @@ export const callingAllLeadersBook = {
   eyebrow: 'Book Preview',
   title: 'Called to Be Warriors, Leaders, and Champions',
   subtitle: 'Breaking Bondage to Porn and Other Sins',
-  coverImage: '/images/books/calling-all-leaders.png',
+  coverImage: '/images/books/calling-all-leaders.webp',
   shortDescription:
     'Called to Be Warriors, Leaders, and Champions is a Christ-centered devotional designed to help people break free from pornography, lust, secrecy, shame, and other sins that keep them in bondage. Through Scripture, prayer, reflection, accountability, and practical battle plans, this book calls readers out of hiding and into freedom. This is not a message of shame. It is a call to courage, purity, identity in Christ, and lasting transformation through the power of Jesus.',
   introduction: [

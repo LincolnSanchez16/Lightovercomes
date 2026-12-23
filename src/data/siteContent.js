@@ -123,7 +123,7 @@ export const bookSnippetCards = [
 export const attributesOfGodPage = {
   eyebrow: 'Book Preview',
   title: 'Daily Encounters with God and His Attributes',
-  coverImage: '/images/books/daily-encounters-attributes.png',
+  coverImage: '/images/books/daily-encounters-attributes.webp',
   intro: [
     'Is our God ordinary, humdrum, boring, or dull? Absolutely not.',
     'James 2:19 tells us that even the demons believe there is one God — and they shudder. If the enemies of God tremble at the reality of who He is, how much more should we, His beloved children, live with holy awe, humble wonder, and joyful worship before Him?',
@@ -189,7 +189,7 @@ export const exchangeBookPage = {
   eyebrow: 'Book Preview',
   title: 'EXCHANGE',
   subtitle: 'Lies of the Enemy for God’s Truth',
-  coverImage: '/images/books/exchange-lies-of-the-enemy.png',
+  coverImage: '/images/books/exchange-lies-of-the-enemy.webp',
   intro: [
     'Are you tired of believing lies that keep you trapped?',
     'Many of the battles we face begin in the mind. Thoughts like “God doesn’t love me anymore,” “I’ll never change,” “I’m too broken,” “My past defines me,” or “I don’t matter” can feel true in moments of fear, shame, temptation, or discouragement.',

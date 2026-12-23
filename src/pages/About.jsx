@@ -7,7 +7,7 @@ import { aboutContent, shopStoreUrl } from '../data/siteContent'
 import { isEmailSignupVisible } from '../lib/emailSubscribers'
 
 const aboutVideoSrc = '/videos/about-us.mp4'
-const aboutVideoPoster = '/images/about-video-poster.jpg'
+const aboutVideoPoster = '/images/about-video-poster.webp'
 
 function AboutDisclosure({ children, eyebrow, title }) {
   const [isOpen, setIsOpen] = useState(false)

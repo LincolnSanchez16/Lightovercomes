@@ -17,9 +17,9 @@ function Resources() {
   }
 
   const snippetImages = {
-    'attributes-of-god': '/images/books/daily-encounters-attributes.png',
-    exchange: '/images/books/exchange-lies-of-the-enemy.png',
-    'calling-all-leaders': '/images/books/calling-all-leaders.png',
+    'attributes-of-god': '/images/books/daily-encounters-attributes.webp',
+    exchange: '/images/books/exchange-lies-of-the-enemy.webp',
+    'calling-all-leaders': '/images/books/calling-all-leaders.webp',
   }
 
   useEffect(() => {
